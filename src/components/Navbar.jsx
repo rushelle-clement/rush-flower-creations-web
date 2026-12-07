@@ -10,6 +10,7 @@ export const navLinks = [
   { to: '/about', label: 'About' },
   { to: '/services', label: 'Services' },
   { to: '/packages', label: 'Packages' },
+  { to: '/wedding-services', label: 'Wedding Services' },
   { to: '/gallery', label: 'Gallery' },
   { to: '/contact', label: 'Contact' },
 ]
@@ -48,7 +49,7 @@ export default function Navbar() {
           />
         </Link>
 
-        <ul className="hidden items-center gap-8 lg:flex">
+        <ul className="hidden items-center gap-6 lg:flex xl:gap-8">
           {navLinks.map((l) => (
             <li key={l.to}>
               <NavLink

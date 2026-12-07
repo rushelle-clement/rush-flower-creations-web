@@ -13,6 +13,7 @@ import Services from './pages/Services'
 import Packages from './pages/Packages'
 import Gallery from './pages/Gallery'
 import Contact from './pages/Contact'
+import WeddingServices from './pages/WeddingServices'
 import NotFound from './pages/NotFound'
 
 function ScrollToTop() {
@@ -38,6 +39,7 @@ export default function App() {
           <Route path="/about" element={page(<About />)} />
           <Route path="/services" element={page(<Services />)} />
           <Route path="/packages" element={page(<Packages />)} />
+          <Route path="/wedding-services" element={page(<WeddingServices />)} />
           <Route path="/gallery" element={page(<Gallery />)} />
           <Route path="/contact" element={page(<Contact />)} />
           <Route path="*" element={page(<NotFound />)} />
