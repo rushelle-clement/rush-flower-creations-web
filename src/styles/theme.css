@@ -1,0 +1,18 @@
+/* Brand theme — every colour on the site comes from here.
+   Use as Tailwind classes: bg-primary, text-olive, border-border, hover:bg-primary-dark … */
+@theme {
+  --color-primary: #B89B3E;
+  --color-primary-dark: #8F7830;
+  --color-primary-light: #D8C27A;
+  --color-olive: #3F4228;
+  --color-olive-light: #7A7B45;
+  --color-sage: #E8E8D8;
+  --color-background: #FAF8F1;
+  --color-white: #FFFFFF;
+  --color-text: #3F4228;
+  --color-text-light: #6B6D57;
+  --color-border: #E5DFC9;
+
+  --font-display: "Playfair Display Variable", "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
